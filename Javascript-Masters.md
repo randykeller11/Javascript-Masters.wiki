@@ -2,7 +2,7 @@
 # Control Tiger Woods front 9 at Augusta by answering some tricky Javascript trivia!
 ##  How I started
 
-I decided to build this game to practice my skills with application building. I started by watching five shot by shot videos of Tiger Woods playing in the masters and kept track of where he hit his shots. At first, I drew hole diagrams with all the shots then I looked to see which shots were hit in similar places. If there were shots hit in the same place with different outcomes I used those to create alternative scenarios for the game.
+I decided to build this game to practice my skills with application building. I started by watching five shot by shot videos of Tiger Woods playing in the masters and kept track of where he hit his ball. I drew hole diagrams with all the shots then I looked to see which shots were hit in similar places. If there were shots hit in the same place with different outcomes I used those to create alternative scenarios for the game.
 ### Hole Diagram
 ![](https://i.imgur.com/bdHHvHI.jpg?1)
 
